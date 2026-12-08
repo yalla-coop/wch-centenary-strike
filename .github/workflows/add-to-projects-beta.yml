@@ -14,7 +14,3 @@ jobs:
         with:
           project-url: https://github.com/orgs/yalla-coop/projects/1
           github-token: ${{ secrets.AUTO_PROJECT }}
-      - uses: actions/add-to-project@v0.1.0
-        with:
-          project-url: https://github.com/orgs/yalla-coop/projects/60
-          github-token: ${{ secrets.AUTO_PROJECT }}
